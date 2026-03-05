@@ -3,4 +3,4 @@ project(26_1)
 
 set(CMAKE_CXX_STANDARD 14)
 
-add_executable(solution main.cpp)
+add_executable(solution main.cpp src.cpp)
